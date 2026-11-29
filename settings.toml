@@ -1,46 +1,125 @@
-config_version = 20
+[accessibility]
+ui_scale = 0.9000000059604645
 
 [bar.default]
-background_opacity = 0.4999999888241291
-margin_ends = 7
-radius = 11
-thickness = 25
+background_opacity = 0.6999999843537807
+border = "primary"
+center = [ "workspaces" ]
+end = [ "media", "tray", "wallpaper", "notifications", "clipboard", "network", "volume", "session" ]
+margin_ends = 0
+padding = 20
+radius = 0
+scale = 0.9000000059604645
+shadow = false
+start = []
+thickness = 26
 
-[[control_center.shortcuts]]
-type = "wifi"
+[control_center]
+hidden_tabs = [ "monitor", "power", "bluetooth", "weather" ]
 
-[[control_center.shortcuts]]
-type = "caffeine"
+[desktop_widgets]
+enabled = false
 
-[[control_center.shortcuts]]
-type = "nightlight"
+[dock]
+shadow = false
 
-[[control_center.shortcuts]]
-type = "notification"
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-2" ]
 
-[[control_center.shortcuts]]
-type = "clipboard"
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
 
-[[control_center.shortcuts]]
-type = "keyboard_layout"
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 680.0
+    cy = 586.0
+    output = "HDMI-A-2"
+    placement_height = 768.0
+    placement_width = 1360.0
+    rotation = 0.0
+    type = "login_box"
 
-[lockscreen]
-blur_intensity = 0.0
-transition = [ "fade" ]
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[osd]
+enabled = false
 
 [shell]
+app_icon_color = "primary"
+corner_radius_scale = 0.5000000074505806
+font_family = "JetBrainsMono NF"
+polkit_agent = true
+popup_shadows = false
 settings_window_translucent = true
 
-[shell.panel]
-transparency_mode = "glass"
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.launcher]
+    categories = false
+    colorize_icons = true
+    fetch_exchange_rates = false
+    ignore_mouse = true
+    layout = "simple"
+    show_app_origin_indicator = false
+    show_icons = false
+
+        [shell.launcher.providers.calculator]
+        global = false
+
+    [shell.panel]
+    shadow = false
+    transparency_mode = "glass"
+    wallpaper_position = "center"
+    wallpaper_show_names = false
 
 [theme]
-wallpaper_scheme = "m3-content"
+pure_black_dark = true
+source = "wallpaper"
 
-[widget.spacer_3]
-length = 11
+    [theme.templates]
+    builtin_ids = [ "btop", "kitty", "mango" ]
+    community_ids = [ "yazi" ]
+
+[wallpaper]
+directory = "/home/mitski/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/mitski/Wallpapers/wallhaven-pkr6mp.png"
+
+    [wallpaper.last]
+    path = "/home/mitski/Wallpapers/wallhaven-pkr6mp.png"
+
+    [wallpaper.monitors.HDMI-A-2]
+    path = "/home/mitski/Wallpapers/wallhaven-pkr6mp.png"
+
+[widget.media]
+hide_when_no_media = true
+rotate_album_art = true
+
+[widget.network]
+show_label = false
 
 [widget.workspaces]
-capsule = false
-capsule_opacity = 0.80000000000000004
-show_tooltip = false
+style = "minimal"
