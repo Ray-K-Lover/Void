@@ -1,2 +1,1 @@
-echo 'export PATH="$HOME/.nix-profile/bin:$PATH"' >> ~/.bashrc
-source ~/.bashrc
+tr '\0' '\n' < /proc/$(pgrep -o noctalia)/environ | grep XDG_DATA_DIRS
