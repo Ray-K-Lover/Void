@@ -103,13 +103,13 @@ source = "wallpaper"
 directory = "/home/mitski/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/mitski/Wallpapers/wallhaven-pkr6mp.png"
+    path = "/home/mitski/Wallpapers/FemmeSoule.jpeg"
 
     [wallpaper.last]
-    path = "/home/mitski/Wallpapers/wallhaven-pkr6mp.png"
+    path = "/home/mitski/Wallpapers/FemmeSoule.jpeg"
 
     [wallpaper.monitors.HDMI-A-2]
-    path = "/home/mitski/Wallpapers/wallhaven-pkr6mp.png"
+    path = "/home/mitski/Wallpapers/FemmeSoule.jpeg"
 
 [widget.media]
 hide_when_no_media = true
