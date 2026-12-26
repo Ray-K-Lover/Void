@@ -23,6 +23,21 @@ enabled = false
 [dock]
 shadow = false
 
+[idle.behavior.lock]
+action = "lock"
+timeout = 0
+enabled = false
+
+[idle.behavior.screen-off]
+action = "screen_off"
+timeout = 0
+enabled = false
+
+[idle.behavior.suspend]
+action = "suspend"
+timeout = 0
+enabled = false
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
