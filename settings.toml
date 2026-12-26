@@ -73,9 +73,6 @@ polkit_agent = true
 popup_shadows = false
 settings_window_translucent = true
 
-    [shell.greeter_sync]
-    auto_sync = true
-
     [shell.launcher]
     categories = false
     colorize_icons = true
