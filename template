@@ -1,0 +1,27 @@
+# Template file for 'libva-intel-driver-irql'
+pkgname=libva-intel-driver-irql
+version=2.4.6
+revision=1
+archs="i686* x86_64*"
+build_style=meson
+configure_args="-Dwith_wayland=yes -Dwith_x11=yes"
+hostmakedepends="pkg-config"
+makedepends="libX11-devel libva-glx-devel libdrm-devel wayland-devel MesaLib-devel"
+provides="libva-intel-driver-${version}_${revision}"
+conflicts="libva-intel-driver>=0"
+short_desc="Video Acceleration (VA) API - Intel Graphics backend (irql fork)"
+maintainer="Orphaned <orphan@voidlinux.org>"
+license="MIT"
+homepage="https://github.com/irql-notlessorequal/intel-vaapi-driver"
+distfiles="${homepage}/archive/refs/tags/${version}.tar.gz"
+checksum=0
+
+pre_configure() {
+	# Only relevant if intel-gpu-tools is installed,
+	# since then the shaders will be recompiled
+	sed -i '1s/python$/&2/' src/shaders/gpp.py
+}
+
+post_install() {
+	vlicense LICENSE
+}
