@@ -14,7 +14,7 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="MIT"
 homepage="https://github.com/irql-notlessorequal/intel-vaapi-driver"
 distfiles="${homepage}/archive/refs/tags/${version}.tar.gz"
-checksum=0
+checksum=c8c4d9f017504a212917e9694a93f3daabae916ba4c561112f711e1ce9f0b864
 
 pre_configure() {
 	# Only relevant if intel-gpu-tools is installed,
